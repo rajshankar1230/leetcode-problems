@@ -7,18 +7,17 @@ public:
         int ans = 0;
         while(start<=end){
             int mid = (start+end)/2;
-           if(nums[mid]>=target){
-               ans = mid;
-               end = mid-1;
-           }else{
-               start = mid+1;
-           }
-           if(nums[n-1]<target){
-            ans = n;
-           }
-
+            if(nums[mid]>=target){
+                ans = mid;
+                end = mid - 1;
+            }else{
+                start = mid + 1;
+            }
+            if(nums[n-1]<target){
+                ans = n;
+            }
         }
-           return ans;
+        return ans;
         
     }
 };
